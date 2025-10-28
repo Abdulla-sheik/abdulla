@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abdulla-sheik" alt="abdulla-sheik" /></a> </p>
 
-- 🔭 I’m currently working on **### 🔭 Currently Working On - 🚀 A personal portfolio website using **React + Tailwind CSS****
+- 🔭 I’m currently working on 🚀 A personal portfolio website using **React + Tailwind CSS****
 
 - 🌱 I’m currently learning **React.js ,Node.js and python**
 
